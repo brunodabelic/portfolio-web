@@ -13,7 +13,7 @@ Projektni zadatak iz kolegija Web dizajn, Sveučilište Sjever, 2026./2027.
 
 ## Tehnologije
 - HTML5
-- Tailwind CSS (`assets/css/style.css`, mobile-first: 1 stupac, od 768 px 2, od 1024 px 3)
+- Tailwind CSS (`assets/css/style.css`, mobile-first; radovi iz dizajna su u 1 stupcu, od 768 px u 2, od 1024 px u 3)
 - GSAP i ScrollTrigger (animacije)
 - JavaScript (`assets/js/main.js`: izbornik, filter, galerija)
 - Fontovi Inter i JetBrains Mono (Google Fonts)
@@ -21,8 +21,8 @@ Projektni zadatak iz kolegija Web dizajn, Sveučilište Sjever, 2026./2027.
 - Hosting: Cloudflare Pages
 
 ## Izrada
-Kod je pisao Claude (Anthropic) u Claude Codeu prema mojim uputama. Radovi, sadržaj i odluke o izgledu su moji.
-
-- Claude radi izravno u mapi projekta na mom računalu.
-- Repozitorij sam napravio ja na GitHubu. Kod je u njega poslan gitom iz terminala (`git push` preko SSH ključa), također preko Claude Codea. Visual Studio Code koristim za pregled koda.
-- Web je objavljen na Cloudflare Pages (brunodabelic.pages.dev). Kad promijenim kod, ručno ga ponovno objavim na Cloudflare i pošaljem isti kod na GitHub, pa su web i GitHub uvijek iste verzije.
+- **Moje:** radovi, sadržaj i odluke o izgledu.
+- **Claude (Anthropic):** napisao je kod u Claude Codeu prema mojim uputama. Rezultat sam pregledavao i tražio izmjene.
+- **Figma:** wireframe i grafički dizajn složeni su uz pomoć Claudea, prema prvoj verziji weba.
+- **GitHub:** repozitorij sam napravio ja, a Claude je kod poslao gitom iz terminala.
+- **Objava:** web je na Cloudflare Pages. Objava nije automatska: nakon izmjene Claude posebno objavi web, a posebno pošalje kod na GitHub.

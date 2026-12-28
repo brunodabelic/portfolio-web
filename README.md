@@ -22,3 +22,7 @@ Projektni zadatak iz kolegija Web dizajn, Sveučilište Sjever, 2026./2027.
 
 ## Izrada
 Kod je pisao Claude (Anthropic) u Claude Codeu prema mojim uputama. Radovi, sadržaj i odluke o izgledu su moji.
+
+- Kod je pisao Claude (Anthropic) u Claude Codeu, izravno u mapi projekta na mom računalu.
+- Repozitorij sam napravio ja na GitHubu. Kod je u njega poslan gitom iz terminala (`git push` preko SSH ključa), također preko Claude Codea. Visual Studio Code koristim za pregled koda.
+- Web je objavljen na Cloudflare Pages i pri svakoj promjeni se ponovno objavljuje, a ista verzija koda šalje se i na GitHub.
